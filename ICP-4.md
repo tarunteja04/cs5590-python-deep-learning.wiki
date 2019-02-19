@@ -7,4 +7,6 @@
 ![](https://github.com/tarunteja04/cs5590-python-deep-learning/blob/master/ICP4/documentation/nvm%20code.JPG)
 ### This is the graph of the expected and the predicted values.
 ![](https://github.com/tarunteja04/cs5590-python-deep-learning/blob/master/ICP4/documentation/graph.JPG)
+### These are the precision,f-measure and the recall values for the nvm model.
+![](https://github.com/tarunteja04/cs5590-python-deep-learning/blob/master/ICP4/documentation/nvm%20values.JPG)
 

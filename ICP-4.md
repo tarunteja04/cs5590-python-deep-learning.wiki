@@ -18,5 +18,7 @@
 ![](https://github.com/tarunteja04/cs5590-python-deep-learning/blob/master/ICP4/documentation/svm%20values.JPG)
 ### This is the accuracy of the svm model
 ![](https://github.com/tarunteja04/cs5590-python-deep-learning/blob/master/ICP4/documentation/svm%20accuracy.JPG)
+## 3.)Compare the results and report accuracy, precision, F-measure and Recall
+
  
 

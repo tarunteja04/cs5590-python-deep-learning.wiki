@@ -20,7 +20,7 @@
 ![](https://github.com/tarunteja04/cs5590-python-deep-learning/blob/master/ICP4/documentation/svm%20accuracy.JPG)
 ## 3.)Compare the results and report accuracy, precision, F-measure and Recall
 ![](https://github.com/tarunteja04/cs5590-python-deep-learning/blob/master/ICP4/documentation/comparision.JPG)
-The video link:https://youtu.be/AfC_Qdrlum4
+## The video link:https://youtu.be/AfC_Qdrlum4
 
  
 

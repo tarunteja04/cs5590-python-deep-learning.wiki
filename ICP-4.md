@@ -9,4 +9,6 @@
 ![](https://github.com/tarunteja04/cs5590-python-deep-learning/blob/master/ICP4/documentation/graph.JPG)
 ### These are the precision,f-measure and the recall values for the nvm model.
 ![](https://github.com/tarunteja04/cs5590-python-deep-learning/blob/master/ICP4/documentation/nvm%20values.JPG)
+### The accuracy of the nvm model is 93.33%
+![](https://github.com/tarunteja04/cs5590-python-deep-learning/blob/master/ICP4/documentation/nvm%20confusion%20matrix%20and%20accuracy.JPG)
 

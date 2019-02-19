@@ -14,7 +14,9 @@
 ## 2.)Implement linear SVMmethodusing scikit library.
 ### This is the code of the svm implementation.
 ![](https://github.com/tarunteja04/cs5590-python-deep-learning/blob/master/ICP4/documentation/svm%20code.JPG)
-### These are the accuracy,precision,recall values
+### These are the F-measure,precision,recall values
 ![](https://github.com/tarunteja04/cs5590-python-deep-learning/blob/master/ICP4/documentation/svm%20values.JPG)
+### This is the accuracy of the svm model
+![](https://github.com/tarunteja04/cs5590-python-deep-learning/blob/master/ICP4/documentation/svm%20accuracy.JPG)
  
 

@@ -1,1 +1,5 @@
-Welcome to the cs5590-python-deep-learning wiki!
+# SUBJECT: PYTHON AND DEEP LEARNING
+# NAME: TARUN TEJA KASTURI
+# CLASS ID:11
+# IN CLASS PROGRAMMING-4
+1.)

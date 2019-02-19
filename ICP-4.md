@@ -6,5 +6,5 @@
 ### Here i have implemented the naive bayes using the scikit-learn.i have imported the libraries. and this is the code for the nvm implementation.
 ![](https://github.com/tarunteja04/cs5590-python-deep-learning/blob/master/ICP4/documentation/nvm%20code.JPG)
 ### This is the graph of the expected and the predicted values.
-![](https://github.com/tarunteja04/cs5590-python-deep-learning/blob/master/ICP4/documentation/nvm%20code.JPG)
+![](https://github.com/tarunteja04/cs5590-python-deep-learning/blob/master/ICP4/documentation/graph.JPG)
 

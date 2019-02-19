@@ -13,5 +13,6 @@
 ![](https://github.com/tarunteja04/cs5590-python-deep-learning/blob/master/ICP4/documentation/nvm%20confusion%20matrix%20and%20accuracy.JPG)
 ## 2.)Implement linear SVMmethodusing scikit library.
 ### This is the code of the svm implementation.
+![](https://github.com/tarunteja04/cs5590-python-deep-learning/blob/master/ICP4/documentation/svm%20code.JPG)
  
 
